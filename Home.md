@@ -4,7 +4,7 @@ Welcome to the CS690-FinalProject wiki!
 We create software for users who have a need to organize and structure daily tasks, remind of bill and responsibilities.
 
 ### Use Cases
-UC1: Keep track of responsibilities
+UC1: [Keep Track of responsibilities ](https://github.com/svaldez831/CS690-FinalProject/issues/2)
 *  User Enters Information
 *  User sees assigned tasks with notes
 *  User does task
