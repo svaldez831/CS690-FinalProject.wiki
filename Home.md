@@ -3,6 +3,9 @@ Welcome to the CS690-FinalProject wiki!
 ### Business Requirement
 We create software for users who have a need to organize and structure daily tasks, remind of bill and responsibilities.
 
+## Constraints
+Project will be developed with dotnet version 8 and produce a console project as the user interface.
+
 ### Use Cases
 UC1: [Keep Track of responsibilities ](https://github.com/svaldez831/CS690-FinalProject/issues/2)
 *  User Enters Information
