@@ -8,8 +8,8 @@ UC1: [Keep Track of responsibilities ](https://github.com/svaldez831/CS690-Final
 *  User Enters Information
 *  User sees assigned tasks with notes
 *  User does task
-*  Once Completed user goes back and checks if done or needs help with notes.
-*  reason is captured
+*  Once Completed user goes back and checks if done or needs help 
+
 Frequency of use: Daily 8am - 8pm
 ## [Prototype](https://github.com/svaldez831/CS690-FinalProject/wiki/Prototype)
 
@@ -38,7 +38,9 @@ UC4: [Generate Clean and Organized reports](https://github.com/svaldez831/CS690-
 
 
 UC5: [Fix lack of communication](https://github.com/svaldez831/CS690-FinalProject/issues/10)
-* Develop note system
+* User can enter information
+* Check what assigned tasks are available 
+* Once task is completed or not note should be attached. 
 * each task should have some information like a date completed, notes from user
 
 ## [Prototype](https://github.com/svaldez831/CS690-FinalProject/wiki/Prototype-5)
