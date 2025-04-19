@@ -19,10 +19,10 @@ Frequency of use: Daily 8am - 8pm
 
 ## UC2: [Assign tasks to Multiple Users](https://github.com/svaldez831/CS690-FinalProject/issues/5)
 * [Admin Logs In](https://github.com/svaldez831/CS690-FinalProject/issues/4)
-* Admin can assign tasks to selected users
-* Admin Can add new users
+* [Admin can assign tasks to users](https://github.com/svaldez831/CS690-FinalProject/issues/5)
+* [Admin Can add new users](https://github.com/svaldez831/CS690-FinalProject/issues/6)
 * admin can add bills and assign them
-* generate reports
+* [Generate Reports](https://github.com/svaldez831/CS690-FinalProject/issues/9)
 
 [Prototype](https://github.com/svaldez831/CS690-FinalProject/wiki/Prototype-2)
 
