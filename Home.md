@@ -20,7 +20,7 @@ UC2: [Assign tasks to Multiple Users](https://github.com/svaldez831/CS690-FinalP
 * admin can add bills and assign them
 * generate reports
 
-UC3: Bill payment Reminder 
+UC3: [Bill payment reminder](https://github.com/svaldez831/CS690-FinalProject/issues/8)
 * User enters information 
 * User Sees a bill was assigned to them
 * User is informed of how many days till due
