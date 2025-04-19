@@ -13,7 +13,7 @@ UC1: [Keep Track of responsibilities ](https://github.com/svaldez831/CS690-Final
 Frequency of use: Daily 8am - 8pm
 ## [Prototype](https://github.com/svaldez831/CS690-FinalProject/wiki/Prototype)
 
-UC2: Assign Tasks to Multiple Users
+UC2: [Assign tasks to Multiple Users](https://github.com/svaldez831/CS690-FinalProject/issues/5)
 * Admin Logs in
 * Admin can assign tasks to selected users
 * Admin Can add new users
