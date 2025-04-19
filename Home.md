@@ -11,4 +11,4 @@ UC1: [Keep Track of responsibilities ](https://github.com/svaldez831/CS690-Final
 *  Once Completed user goes back and checks if done or needs help with notes.
 *  reason is captured
 Frequency of use: Daily 8am - 8pm
-[Prototype](https://github.com/svaldez831/CS690-FinalProject/wiki/Prototype)
+## [Prototype](https://github.com/svaldez831/CS690-FinalProject/wiki/Prototype)
