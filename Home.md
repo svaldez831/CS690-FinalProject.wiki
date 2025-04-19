@@ -26,7 +26,7 @@ UC3: Bill payment Reminder
 * User is informed of how many days till due
 * User can choose if they paid or not
 
-UC4: Generate clean and Organized reports
+UC4: [Generate Clean and Organized reports](https://github.com/svaldez831/CS690-FinalProject/issues/9)
 
 UC5: [Fix lack of communication](https://github.com/svaldez831/CS690-FinalProject/issues/10)
 
