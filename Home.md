@@ -1,6 +1,6 @@
 Welcome to the CS690-FinalProject wiki!
 
-### Business Requirement
+# Business Requirement
 We create software for users who have a need to organize and structure daily tasks, remind of bill and responsibilities.
 
 ## Constraints
