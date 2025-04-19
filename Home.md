@@ -1,0 +1,12 @@
+Welcome to the CS690-FinalProject wiki!
+
+### Business Requirement
+We create software for users who have a need to organize and structure daily tasks, remind of bill and responsibilities.
+
+### Use Cases
+UC1: Keep track of responsibilities
+*  User Enters Information
+*  User sees assigned tasks with notes
+*  User does task
+*  Once Completed user goes back and checks if done or needs help with notes.
+*  reason is captured
