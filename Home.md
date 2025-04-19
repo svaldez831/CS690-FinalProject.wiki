@@ -8,10 +8,10 @@ Project will be developed with dotnet version 8 and produce a console project as
 
 # Use Cases
 ## UC1: [Keep Track of responsibilities ](https://github.com/svaldez831/CS690-FinalProject/issues/2)
-*  User Enters Information
-*  User sees assigned tasks with notes
+*  [User Enters information](https://github.com/svaldez831/CS690-FinalProject/issues/1)
+*  [User Sees Assigned tasks with notes](https://github.com/svaldez831/CS690-FinalProject/issues/2)
 *  User does task
-*  Once Completed user goes back and checks if done or needs help 
+*  [Once Completed user goes back and checks if done or needs help ](https://github.com/svaldez831/CS690-FinalProject/issues/3)
 
 Frequency of use: Daily 8am - 8pm
 
