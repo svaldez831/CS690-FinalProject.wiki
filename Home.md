@@ -14,6 +14,7 @@ Project will be developed with dotnet version 8 and produce a console project as
 *  Once Completed user goes back and checks if done or needs help 
 
 Frequency of use: Daily 8am - 8pm
+
 [Prototype](https://github.com/svaldez831/CS690-FinalProject/wiki/Prototype)
 
 ## UC2: [Assign tasks to Multiple Users](https://github.com/svaldez831/CS690-FinalProject/issues/5)
