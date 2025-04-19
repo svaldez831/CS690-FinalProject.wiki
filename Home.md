@@ -27,6 +27,10 @@ UC3: [Bill payment reminder](https://github.com/svaldez831/CS690-FinalProject/is
 * User can choose if they paid or not
 
 UC4: [Generate Clean and Organized reports](https://github.com/svaldez831/CS690-FinalProject/issues/9)
+* Admin can generate weekly report 
+* * Sees what is assigned to people
+* * what bills are due this week
+* * Total Completed
 
 UC5: [Fix lack of communication](https://github.com/svaldez831/CS690-FinalProject/issues/10)
 
