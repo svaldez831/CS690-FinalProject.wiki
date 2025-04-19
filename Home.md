@@ -14,36 +14,36 @@ Project will be developed with dotnet version 8 and produce a console project as
 *  Once Completed user goes back and checks if done or needs help 
 
 Frequency of use: Daily 8am - 8pm
-### [Prototype](https://github.com/svaldez831/CS690-FinalProject/wiki/Prototype)
+[Prototype](https://github.com/svaldez831/CS690-FinalProject/wiki/Prototype)
 
-UC2: [Assign tasks to Multiple Users](https://github.com/svaldez831/CS690-FinalProject/issues/5)
+## UC2: [Assign tasks to Multiple Users](https://github.com/svaldez831/CS690-FinalProject/issues/5)
 * Admin Logs in
 * Admin can assign tasks to selected users
 * Admin Can add new users
 * admin can add bills and assign them
 * generate reports
 
-## [Prototype](https://github.com/svaldez831/CS690-FinalProject/wiki/Prototype-2)
+[Prototype](https://github.com/svaldez831/CS690-FinalProject/wiki/Prototype-2)
 
-UC3: [Bill payment reminder](https://github.com/svaldez831/CS690-FinalProject/issues/8)
+## UC3: [Bill payment reminder](https://github.com/svaldez831/CS690-FinalProject/issues/8)
 * User enters information 
 * User Sees a bill was assigned to them
 * User is informed of how many days till due
 * User can choose if they paid or not
 
-## [Prototype](https://github.com/svaldez831/CS690-FinalProject/wiki/Prototype-3)
+[Prototype](https://github.com/svaldez831/CS690-FinalProject/wiki/Prototype-3)
 
-UC4: [Generate Clean and Organized reports](https://github.com/svaldez831/CS690-FinalProject/issues/9)
+## UC4: [Generate Clean and Organized reports](https://github.com/svaldez831/CS690-FinalProject/issues/9)
 * Admin can generate weekly report 
 * * Sees what is assigned to people
 * * what bills are due this week
 * * Total Completed
 
 
-UC5: [Fix lack of communication](https://github.com/svaldez831/CS690-FinalProject/issues/10)
+## UC5: [Fix lack of communication](https://github.com/svaldez831/CS690-FinalProject/issues/10)
 * User can enter information
 * Check what assigned tasks are available 
 * Once task is completed or not note should be attached. 
 * each task should have some information like a date completed, notes from user
 
-## [Prototype](https://github.com/svaldez831/CS690-FinalProject/wiki/Prototype-5)
+ [Prototype](https://github.com/svaldez831/CS690-FinalProject/wiki/Prototype-5)
