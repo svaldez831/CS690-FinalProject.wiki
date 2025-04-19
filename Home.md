@@ -12,3 +12,16 @@ UC1: [Keep Track of responsibilities ](https://github.com/svaldez831/CS690-Final
 *  reason is captured
 Frequency of use: Daily 8am - 8pm
 ## [Prototype](https://github.com/svaldez831/CS690-FinalProject/wiki/Prototype)
+
+UC2: Assign Tasks to Multiple Users
+* Admin Logs in
+* Admin can assign tasks to selected users
+* Admin Can add new users
+* admin can add bills and assign them
+* generate reports
+
+UC3: Bill payment Reminder 
+* User enters information 
+* User Sees a bill was assigned to them
+* User is informed of how many days till due
+* User can choose if they paid or not
