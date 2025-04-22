@@ -48,3 +48,6 @@ Frequency of use: Daily 8am - 8pm
 * each task should have some information like a date completed, notes from user
 
  [Prototype](https://github.com/svaldez831/CS690-FinalProject/wiki/Prototype-5)
+
+## Domain Model 
+[Domain Model](https://github.com/svaldez831/CS690-FinalProject/wiki/Domain-Model)
