@@ -57,3 +57,6 @@ Frequency of use: Daily 8am - 8pm
 
 ## Archetecture 
 [Archetecture](https://github.com/svaldez831/CS690-FinalProject/wiki/Architecture)
+
+## User Interface Design
+[UI Design](https://github.com/svaldez831/CS690-FinalProject/wiki/User-Interface-Design)
