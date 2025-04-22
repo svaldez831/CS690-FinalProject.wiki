@@ -54,3 +54,6 @@ Frequency of use: Daily 8am - 8pm
 
 ## Activity Diagram
 [Activity Diagram](https://github.com/svaldez831/CS690-FinalProject/wiki/Activity-Diagram)
+
+## Archetecture 
+[Archetecture](https://github.com/svaldez831/CS690-FinalProject/wiki/Architecture)
