@@ -1,4 +1,4 @@
-Welcome to the CS690-FinalProject wiki!
+# Welcome to the CS690-FinalProject wiki!
 # Scenario: A Day in the Life of Jordan
 
 ![Screenshot 2025-04-26 at 2 26 38 AM](https://github.com/user-attachments/assets/d3b391d1-3d61-47ed-8a02-6478d3d9a4e5)
