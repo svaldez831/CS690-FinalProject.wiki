@@ -65,5 +65,8 @@ Frequency of use: Daily 8am - 8pm
 ### User Interface Design
 [UI Design](https://github.com/svaldez831/CS690-FinalProject/wiki/User-Interface-Design)
 
+### Developer Documentation 
+[Developer Docs](https://github.com/svaldez831/CS690-FinalProject/wiki/Developer-Documentation)
+
 ### User Documentation 
 [User Docs](https://github.com/svaldez831/CS690-FinalProject/wiki/User-Documentation)
