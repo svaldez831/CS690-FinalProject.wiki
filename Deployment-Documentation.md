@@ -3,8 +3,8 @@ This document is for a semi-technical person to run and maintain the application
 Download the executable
 
 Go to the latest release:
-https://github.com/hergin/CS690-BusShuttleProject/releases/
-Download the executable called BusShuttleProject.zip
+https://github.com/svaldez831/CS690-FinalProject/releases
+Download the executable called TaskManager2.zip
 Unzip it in your local
 Running the application
 
