@@ -1,4 +1,3 @@
-This document is for a semi-technical person to run and maintain the application.
 
 Download the executable
 
